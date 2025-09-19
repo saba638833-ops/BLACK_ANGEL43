@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman | Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="dark-mode">
+
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <header class="main-header" id="header">
+        <nav>
+            <div class="logo">
+                <i class="fas fa-terminal"></i>
+            </div>
+            <ul class="nav-links desktop-nav">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <div class="popup-nav-container" id="popup-nav-container">
+        <div class="popup-nav">
+            <div class="close-menu" id="close-menu">&times;</div>
+            <ul class="popup-nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero-section">
+            <div class="parallax-bg" style="background-image: url('https://images.unsplash.com/photo-1550009156-f5d13b7890a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNTkyMzN8MHwxfHNlYXJjaHwxNXx8ZGFyayUyMHRlY2glMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTcyNjk2MjcyOHww&ixlib=rb-4.0.3&q=80&w=1920');"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle animate-text-reveal" data-reveal-delay="0.1s">Hello, I'm</p>
+                <h1 class="animate-text-reveal" data-reveal-delay="0.3s">Aman</h1>
+                <p class="hero-tagline animate-text-reveal" data-reveal-delay="0.5s">A creative professional with a passion for exceptional design & development.</p>
+                <a href="#portfolio" class="cta-button animate-text-reveal" data-reveal-delay="0.7s">Explore My Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding">
+            <h2 class="section-title fade-in-up">About Me</h2>
+            <div class="about-grid">
+                <div class="about-photo-container fade-in-up">
+                    <img src="circle-logo.jpg" alt="Professional headshot of the client" class="profile-photo">
+                </div>
+                <div class="about-text fade-in-up">
+                    <p>With 4 years of experience, I bring a unique blend of creativity and technical expertise to every project. My passion lies in crafting elegant and efficient digital solutions that not only look exceptional but also deliver outstanding user experiences.</p>
+                    <p>I thrive on challenges and constantly seek to innovate, staying abreast of the latest technologies and design trends. Let's build something remarkable together.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-padding">
+            <h2 class="section-title fade-in-up">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item fade-in-up">
+                    <i class="fas fa-laptop-code skill-icon"></i>
+                    <h3>Web Development</h3>
+                    <p>Expert in front-end and back-end development, creating robust and scalable applications.</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="95" style="width: 0;"></div>
+                        <span class="progress-text">0%</span>
+                    </div>
+                </div>
+                <div class="skill-item fade-in-up" style="--delay: 0.2s;">
+                    <i class="fas fa-drafting-compass skill-icon"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive and engaging user interfaces with a focus on usability and aesthetics.</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="90" style="width: 0;"></div>
+                        <span class="progress-text">0%</span>
+                    </div>
+                </div>
+                <div class="skill-item fade-in-up" style="--delay: 0.4s;">
+                    <i class="fas fa-server skill-icon"></i>
+                    <h3>Python Development</h3>
+                    <p>Proficient in making py scripts with ease, provided for a community on telegram.</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" data-progress="85" style="width: 0;"></div>
+                        <span class="progress-text">0%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section-padding">
+            <h2 class="section-title fade-in-up">Selected Works</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item-container fade-in-up">
+                    <div class="project-image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1511300636408-a6346d892135?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNTkyMzN8MHwxfHNlYXJjaHwxNHx8YWJzdHJhY3QlMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3MjcwMTIwODh8MA&ixlib=rb-4.0.3&q=80&w=600" alt="Abstract Background 1">
+                    </div>
+                    <div class="project-details">
+                        <h3>Project: Empty</h3>
+                        <p>Web Development</p>
+                        <a href="#" class="portfolio-button">View Work</a>
+                    </div>
+                </div>
+                <div class="portfolio-item-container fade-in-up" style="--delay: 0.2s;">
+                    <div class="project-image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1543349688-69bc430c6a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNTkyMzN8MHwxfHNlYXJjaHwxMHx8Z2VvbWV0cmljJTIwZGFyayUyMHRleHR1cmV8ZW58MHx8fHwxNzI3MDEyMTE2fDA&ixlib=rb-4.0.3&q=80&w=600" alt="Abstract Background 2">
+                    </div>
+                    <div class="project-details">
+                        <h3>Project: Empty</h3>
+                        <p>UI/UX Design</p>
+                        <a href="#" class="portfolio-button">View Work</a>
+                    </div>
+                </div>
+                <div class="portfolio-item-container fade-in-up" style="--delay: 0.4s;">
+                    <div class="project-image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1507238691740-b52d2ce76557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNTkyMzN8MHwxfHNlYXJjaHwxNHx8ZGFyayUyMGFic3RyYWN0JTIwd2FsbHBhcGVyfGVufDB8fHx8MTcyNzAxMjEyNXww&ixlib=rb-4.0.3&q=80&w=600" alt="Abstract Background 3">
+                    </div>
+                    <div class="project-details">
+                        <h3>Project: Empty</h3>
+                        <p>Cloud Engineering</p>
+                        <a href="#" class="portfolio-button">View Work</a>
+                    </div>
+                </div>
+                <div class="portfolio-item-container fade-in-up" style="--delay: 0.6s;">
+                    <div class="project-image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1587840243542-a63318991475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNTkyMzN8MHwxfHNlYXJjaHwxNnx8bW9kZXJuJTIwZGFyayUyMHRleHR1cmV8ZW58MHx8fHwxNzI3MDEyMTQ3fDA&ixlib=rb-4.0.3&q=80&w=600" alt="Abstract Background 4">
+                    </div>
+                    <div class="project-details">
+                        <h3>Project: Empty</h3>
+                        <p>Mobile Development</p>
+                        <a href="#" class="portfolio-button">View Work</a>
+                    </div>
+                </div>
+                <div class="portfolio-item-container fade-in-up" style="--delay: 0.8s;">
+                    <div class="project-image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1487611867185-5176b88f3410?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNTkyMzN8MHwxfHNlYXJjaHwxOHx8ZGFyayUyMHRlY2glMjBhYnN0cmFjdHxlbnwwfHx8fDE3MjcwMTIxODV8MA&ixlib=rb-4.0.3&q=80&w=600" alt="Abstract Background 5">
+                    </div>
+                    <div class="project-details">
+                        <h3>Project: Empty</h3>
+                        <p>Data Visualization</p>
+                        <a href="#" class="portfolio-button">View Work</a>
+                    </div>
+                </div>
+                <div class="portfolio-item-container fade-in-up" style="--delay: 1.0s;">
+                    <div class="project-image-placeholder">
+                        <img src="https://images.unsplash.com/photo-1541462657856-e61483833b66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNTkyMzN8MHwxfHNlYXJjaHwyMnx8ZGFyayUyMG1pbmltYWwlMjBhYnN0cmFjdHxlbnwwfHx8fDE3MjcwMTIxOTl8MA&ixlib=rb-4.0.3&q=80&w=600" alt="Abstract Background 6">
+                    </div>
+                    <div class="project-details">
+                        <h3>Project: Empty</h3>
+                        <p>Software Engineering</p>
+                        <a href="#" class="portfolio-button">View Work</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="section-padding cta-section">
+            <h2 class="section-title fade-in-up">Ready to Transform Your Ideas into Reality?</h2>
+            <p class="cta-text fade-in-up">Let's collaborate on a project that truly stands out. Reach out today to discuss your vision!</p>
+            <a href="#contact" class="cta-button fade-in-up">Get in Touch</a>
+        </section>
+
+        <section id="contact" class="section-padding">
+            <h2 class="section-title fade-in-up">Contact</h2>
+            <div class="contact-info">
+                <a href="mailto:aman.sw062@gmail.com" class="contact-link fade-in-up">
+                    <i class="fas fa-envelope"></i>
+                    <span>aman.sw062@gmail.com</span>
+                </a>
+                <a href="#" class="contact-link fade-in-up" style="--delay: 0.2s;">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 90000 00000</span>
+                </a>
+            </div>
+            <div class="social-links fade-in-up" style="--delay: 0.4s;">
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Aman, All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
